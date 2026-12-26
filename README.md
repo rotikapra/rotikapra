@@ -20,19 +20,18 @@
 
 ```python
 class AIEngineer:
-    def __init__(self):
-        self.handle   = "rotikapra"
-        self.role     = "Machine Learning & AI Engineer"
-        self.focus    = ["LLM applications", "RAG pipelines", "AI agents",
-                         "Deep learning", "Computer vision", "NLP"]
-        self.stack    = ["Python", "PyTorch", "Hugging Face", "scikit-learn"]
-        self.motto    = "Data in, decisions out."
+    handle = "rotikapra"
+    role   = "Machine Learning & AI Engineer"
+    focus  = ["LLM apps", "RAG", "AI agents",
+              "Deep learning", "Vision", "NLP"]
+    stack  = ["Python", "PyTorch",
+              "Hugging Face", "scikit-learn"]
 
-    def currently(self):
+    def now(self):
         return {
-            "building": "LLM-powered agents and retrieval systems",
-            "learning": "Efficient fine-tuning (LoRA / QLoRA) and evals",
-            "exploring": "Multimodal models (vision + language)",
+            "building":  "LLM agents & retrieval",
+            "learning":  "LoRA / QLoRA fine-tuning",
+            "exploring": "Multimodal models",
         }
 ```
 
@@ -83,25 +82,11 @@ class AIEngineer:
 
 ---
 
-### 🚀 Featured projects
-
-> 🛠️ Repositories are on the way. This section will fill up as projects go public.
-
-| Project | Description | Stack |
-|---|---|---|
-| 🔍 **RAG knowledge assistant** | Chat with your documents: chunking, hybrid search, re-ranking and cited answers | `LangChain` `FAISS` `Claude/OpenAI` `Streamlit` |
-| 🤖 **Multi-agent research bot** | Agents that plan, search, read and write a report with sources | `LangGraph` `Tool calling` `Python` |
-| 👁️ **Real-time object detection** | Custom-trained detector running on video streams | `PyTorch` `YOLO` `OpenCV` |
-| 💬 **Fine-tuned domain LLM** | Small open model adapted to a niche domain with QLoRA, with evals | `Transformers` `PEFT` `W&B` |
-| 📈 **Tabular ML pipeline** | End-to-end prediction pipeline from raw CSV to explained model | `Pandas` `XGBoost` `SHAP` |
-
----
-
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rotikapra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rotikapra&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rotikapra&theme=tokyonight" alt="stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rotikapra&theme=tokyonight" alt="top languages" />
 </p>
 
 <p align="center">
@@ -109,11 +94,7 @@ class AIEngineer:
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rotikapra&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rotikapra&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="trophies" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rotikapra&theme=tokyonight" alt="contributions" />
 </p>
 
 ---
