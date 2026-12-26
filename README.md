@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=rotikapra&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Machine%20Learning%20%26%20AI%20Engineer&descAlignY=58&descSize=20" alt="header" />
+  <img src="assets/header.svg" width="100%" alt="rotikapra, Machine Learning &amp; AI Engineer" />
 </p>
 
 <p align="center">
@@ -18,28 +18,29 @@
 
 ### 🧠 About me
 
-```python
-class AIEngineer:
-    handle = "rotikapra"
-    role   = "Machine Learning & AI Engineer"
-    focus  = ["LLM apps", "RAG", "AI agents",
-              "Deep learning", "Vision", "NLP"]
-    stack  = ["Python", "PyTorch",
-              "Hugging Face", "scikit-learn"]
+I'm an ML and AI engineer who likes taking models from a notebook to something people can actually use. Most of my time goes into **LLM applications**, **retrieval systems** and **deep learning** for vision and language.
 
-    def now(self):
-        return {
-            "building":  "LLM agents & retrieval",
-            "learning":  "LoRA / QLoRA fine-tuning",
-            "exploring": "Multimodal models",
-        }
-```
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🤖 LLMs &amp; agents</h4>
+      RAG pipelines, tool-using agents, structured outputs and evals.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🔥 Deep learning</h4>
+      Training and fine-tuning models for computer vision and NLP.
+    </td>
+    <td width="33%" valign="top">
+      <h4>📊 Data &amp; ML</h4>
+      Cleaning, feature engineering and classic models that just work.
+    </td>
+  </tr>
+</table>
 
-- 🔭 Building **LLM apps, RAG pipelines and autonomous agents** end to end
-- 🧪 Training and fine-tuning **deep learning models** for vision and language
-- 📊 Doing the unglamorous part too: **data cleaning, feature engineering, evaluation**
-- 🤝 Open to collaborating on **open-source AI** projects
-- ⚡ Fun fact: the best model is usually the one with the cleanest data
+- 🔭 **Building:** LLM-powered agents and retrieval systems
+- 🌱 **Learning:** efficient fine-tuning with LoRA / QLoRA
+- 🧪 **Exploring:** multimodal models (vision + language)
+- 🤝 **Open to:** collaborating on open-source AI projects
 
 ---
 
