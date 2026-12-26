@@ -30,6 +30,6 @@
     <animate attributeName="d" dur="8s" repeatCount="indefinite"
       values="M0 175 Q250 140 500 175 T1000 175 V220 H0 Z;M0 175 Q250 205 500 175 T1000 175 V220 H0 Z;M0 175 Q250 140 500 175 T1000 175 V220 H0 Z"/>
   </path>
-  <text x="500" y="108" text-anchor="middle" class="t">rotikapra</text>
+  <text x="500" y="108" text-anchor="middle" class="t">rotikaprakitabein</text>
   <text x="500" y="150" text-anchor="middle" class="s">MACHINE LEARNING &amp; AI ENGINEER</text>
 </svg>

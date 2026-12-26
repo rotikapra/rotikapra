@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="rotikapra, Machine Learning &amp; AI Engineer" />
+  <img src="assets/header.svg" width="100%" alt="rotikaprakitabein, Machine Learning &amp; AI Engineer" />
 </p>
 
 <p align="center">
